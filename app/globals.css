@@ -21,3 +21,57 @@ body {
     text-wrap: balance;
   }
 }
+
+/* ── Ascendher ("dawn over aubergine") ───────────────────────────── */
+.ascendher-root {
+  --dawn: radial-gradient(
+      120% 90% at 18% 8%,
+      rgba(231, 154, 147, 0.5) 0%,
+      transparent 55%
+    ),
+    radial-gradient(110% 80% at 92% 0%, rgba(233, 192, 131, 0.42) 0%, transparent 50%),
+    radial-gradient(120% 120% at 70% 100%, rgba(157, 134, 201, 0.32) 0%, transparent 55%);
+}
+
+.ascendher-root ::selection {
+  background: rgba(233, 192, 131, 0.28);
+  color: #f6efe6;
+}
+
+/* Luminous champagne text */
+.ascend-shimmer {
+  background: linear-gradient(
+    100deg,
+    #e9c083 0%,
+    #f6efe6 25%,
+    #e79a93 50%,
+    #f6efe6 75%,
+    #e9c083 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+/* Fine film grain to kill banding on the dark gradients */
+.ascend-grain::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.04;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+.ascend-hairline {
+  border-image: linear-gradient(
+      90deg,
+      transparent,
+      rgba(233, 192, 131, 0.55),
+      transparent
+    )
+    1;
+}
