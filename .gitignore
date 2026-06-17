@@ -37,3 +37,6 @@ next-env.d.ts
 
 # Skills installed at session start by .claude/hooks/session-start.sh
 /.claude/skills/
+
+# Ascendher waitlist local fallback store
+/data/waitlist.local.json
