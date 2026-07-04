@@ -1,0 +1,1372 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- ====== PRIMARY SEO ====== -->
+  <title>Steel &amp; Stiletto Consulting | AI Systems for Contractors</title>
+  <meta name="description" content="We build AI-powered business systems and coaching for contractors who are done winging it. Bidding templates, automation, GHL setup &amp; more. Based in Newberry, SC — remote nationwide." />
+  <meta name="keywords" content="contractor consulting, AI for contractors, contractor coaching, GHL setup, GoHighLevel contractors, contractor automation, business systems contractors, Newberry SC consulting" />
+  <meta name="author" content="Steel &amp; Stiletto Consulting" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.steelandstiletto.com/" />
+
+  <!-- ====== OPEN GRAPH ====== -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.steelandstiletto.com/" />
+  <meta property="og:title" content="Steel &amp; Stiletto Consulting | AI Systems for Contractors" />
+  <meta property="og:description" content="We build AI-powered business systems for contractors who are done winging it. Coaching, automation, templates, and real results in 90 days." />
+  <meta property="og:image" content="https://www.steelandstiletto.com/assets/images/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:site_name" content="Steel &amp; Stiletto Consulting" />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- ====== TWITTER CARDS ====== -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@steelandstiletto" />
+  <meta name="twitter:title" content="Steel &amp; Stiletto Consulting | AI Systems for Contractors" />
+  <meta name="twitter:description" content="We build AI-powered business systems for contractors who are done winging it." />
+  <meta name="twitter:image" content="https://www.steelandstiletto.com/assets/images/og-image.jpg" />
+
+  <!-- ====== FONTS ====== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&family=Inter:wght@300;400;500;600&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&family=Inter:wght@300;400;500;600&display=swap" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&family=Inter:wght@300;400;500;600&display=swap" /></noscript>
+
+  <!-- ====== STYLES ====== -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- ====== STRUCTURED DATA ====== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "LocalBusiness",
+        "@id": "https://www.steelandstiletto.com/#business",
+        "name": "Steel &amp; Stiletto Consulting",
+        "description": "AI-powered business systems and coaching for contractors. Claude AI setup, GHL implementation, bid templates, revenue recovery, and business formation documents.",
+        "url": "https://www.steelandstiletto.com",
+        "telephone": "+18039454013",
+        "email": "info@steelandstiletto.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Newberry",
+          "addressRegion": "SC",
+          "addressCountry": "US"
+        },
+        "priceRange": "$$",
+        "areaServed": "United States",
+        "serviceType": ["Business Consulting", "AI Implementation", "Contractor Coaching"],
+        "knowsAbout": ["Claude AI", "GoHighLevel", "Contractor Business Systems", "Construction Management"]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.steelandstiletto.com/#website",
+        "url": "https://www.steelandstiletto.com",
+        "name": "Steel &amp; Stiletto Consulting",
+        "description": "AI systems and coaching for contractors"
+      }
+    ]
+  }
+  </script>
+
+  <!-- ====== FAVICON ====== -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+</head>
+
+<body>
+
+  <!-- ====== LOADER ====== -->
+  <div id="loader" class="loader" aria-hidden="true" role="presentation">
+    <div class="loader__inner">
+      <div class="loader__logo">S<span>&amp;</span>S</div>
+      <div class="loader__bar"><div class="loader__progress"></div></div>
+      <p class="loader__text">Loading</p>
+    </div>
+  </div>
+
+  <!-- ====== SCROLL PROGRESS ====== -->
+  <div id="scrollProgress" class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ====== CANVAS BACKGROUND ====== -->
+  <canvas id="bgCanvas" class="bg-canvas" aria-hidden="true"></canvas>
+
+  <!-- ====== MOUSE GLOW ====== -->
+  <div id="mouseGlow" class="mouse-glow" aria-hidden="true"></div>
+
+  <!-- ====== ANNOUNCEMENT BAR ====== -->
+  <div id="announcementBar" class="announcement-bar" role="note" aria-label="Announcement">
+    <div class="announcement-bar__content">
+      <span class="announcement-bar__dot" aria-hidden="true"></span>
+      <span><strong>New:</strong> 90-Minute Quick Start — Claude set up and solving real problems in your business for just $297.</span>
+      <a href="#pricing" class="announcement-bar__link">See What's Included →</a>
+    </div>
+    <button id="closeAnnouncement" class="announcement-bar__close" aria-label="Close announcement">
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+        <path d="M1 1l12 12M13 1L1 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+    </button>
+  </div>
+
+  <!-- ====== NAVIGATION ====== -->
+  <header id="siteHeader" class="site-header" role="banner">
+    <nav class="nav container" aria-label="Primary navigation">
+
+      <a href="/" class="nav__logo" aria-label="Steel &amp; Stiletto Consulting — Home">
+        <div class="nav__logo-mark" aria-hidden="true">S&amp;S</div>
+        <div class="nav__logo-text">
+          <span class="nav__logo-name">Steel &amp; Stiletto</span>
+          <span class="nav__logo-sub">Consulting</span>
+        </div>
+      </a>
+
+      <ul class="nav__links" role="list">
+        <li><a href="#story"     class="nav__link">Our Story</a></li>
+        <li><a href="#services"  class="nav__link">Services</a></li>
+        <li><a href="#process"   class="nav__link">How It Works</a></li>
+        <li><a href="#pricing"   class="nav__link">Pricing</a></li>
+        <li><a href="#contact"   class="nav__link">Contact</a></li>
+      </ul>
+
+      <a href="#contact" class="btn btn--primary nav__cta">Book Strategy Call</a>
+
+      <button id="navToggle" class="nav__toggle" aria-label="Open mobile menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span class="nav__toggle-line"></span>
+        <span class="nav__toggle-line"></span>
+        <span class="nav__toggle-line"></span>
+      </button>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="mobile-menu" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+      <ul class="mobile-menu__links" role="list">
+        <li><a href="#story"       class="mobile-menu__link">Our Story</a></li>
+        <li><a href="#services"    class="mobile-menu__link">Services</a></li>
+        <li><a href="#process"     class="mobile-menu__link">How It Works</a></li>
+        <li><a href="#portfolio"   class="mobile-menu__link">Case Studies</a></li>
+        <li><a href="#pricing"     class="mobile-menu__link">Pricing</a></li>
+        <li><a href="#faq"         class="mobile-menu__link">FAQ</a></li>
+        <li><a href="#contact"     class="mobile-menu__link">Contact</a></li>
+      </ul>
+      <div class="mobile-menu__footer">
+        <a href="tel:8039454013"  class="btn btn--ghost   mobile-menu__btn">Call 803-945-4013</a>
+        <a href="#contact"        class="btn btn--primary mobile-menu__btn">Book Strategy Call</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ====== SKIP LINK ====== -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <main id="main-content">
+
+    <!-- ================================================
+         HERO
+    ================================================ -->
+    <section class="hero" id="home" aria-labelledby="hero-heading">
+      <div class="hero__content container">
+
+        <div class="hero__badge reveal-fade">
+          <span class="hero__badge-pulse" aria-hidden="true"></span>
+          Contractor Business Consulting
+        </div>
+
+        <h1 class="hero__headline reveal-up" id="hero-heading">
+          Built for the<br>
+          <em class="text-accent">Trades.</em><br>
+          Run Like a<br>
+          <em class="text-accent">Business.</em>
+        </h1>
+
+        <p class="hero__sub reveal-up" style="--delay:.15s">
+          AI systems and coaching for contractors who are done winging it.
+          We build the back-end of your business so you can stop putting
+          out fires and start stacking profit.
+        </p>
+
+        <div class="hero__actions reveal-up" style="--delay:.3s">
+          <a href="#contact" class="btn btn--primary btn--lg">
+            Book Your Strategy Call
+            <svg class="btn__icon" aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none">
+              <path d="M3.5 9h11M9 3.5l5.5 5.5L9 14.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a href="tel:8039454013" class="btn btn--ghost btn--lg">
+            <svg class="btn__icon" aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none">
+              <path d="M2 3.2A1.2 1.2 0 013.2 2h.7a1.2 1.2 0 011.13.79l.52 1.57a1.2 1.2 0 01-.27 1.26L4.26 6.63a7.21 7.21 0 003.47 3.47l1.01-1.01a1.2 1.2 0 011.26-.27l1.57.52A1.2 1.2 0 0112.8 10.5v.7A1.2 1.2 0 0111.6 12.4C5.69 12.4 1 7.71 1 1.8" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+            </svg>
+            Call 803-945-4013
+          </a>
+        </div>
+
+        <div class="hero__stats reveal-up" style="--delay:.45s" aria-label="Key statistics">
+          <div class="hero__stat">
+            <span class="hero__stat-value">
+              <span class="hero__stat-num" data-count="40">0</span><span class="hero__stat-suffix">+</span>
+            </span>
+            <span class="hero__stat-label">Years in Construction</span>
+          </div>
+          <div class="hero__stat-sep" aria-hidden="true"></div>
+          <div class="hero__stat">
+            <span class="hero__stat-value">
+              <span class="hero__stat-pre">$</span><span class="hero__stat-num" data-count="63">0</span><span class="hero__stat-suffix">K+</span>
+            </span>
+            <span class="hero__stat-label">Single Client Win</span>
+          </div>
+          <div class="hero__stat-sep" aria-hidden="true"></div>
+          <div class="hero__stat">
+            <span class="hero__stat-value">
+              <span class="hero__stat-num" data-count="90">0</span><span class="hero__stat-suffix">-Day</span>
+            </span>
+            <span class="hero__stat-label">Avg. to First System</span>
+          </div>
+        </div>
+
+      </div>
+
+      <a href="#story" class="hero__scroll" aria-label="Scroll to story">
+        <span class="hero__scroll-line" aria-hidden="true"></span>
+        <span class="hero__scroll-text">Scroll</span>
+      </a>
+
+      <div class="hero__orb hero__orb--1" aria-hidden="true"></div>
+      <div class="hero__orb hero__orb--2" aria-hidden="true"></div>
+    </section>
+
+    <!-- ================================================
+         STORY
+    ================================================ -->
+    <section class="story section" id="story" aria-labelledby="story-heading">
+      <div class="container">
+        <div class="story__grid">
+
+          <div class="story__visual">
+            <div class="story__frame reveal-left">
+              <div class="story__frame-inner" aria-hidden="true">
+                <!-- Abstract AI / construction illustration -->
+                <svg viewBox="0 0 380 460" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Abstract representation of AI meets construction">
+                  <!-- Grid lines -->
+                  <line x1="40" y1="0" x2="40" y2="460" stroke="rgba(57,255,20,0.06)" stroke-width="1"/>
+                  <line x1="120" y1="0" x2="120" y2="460" stroke="rgba(57,255,20,0.06)" stroke-width="1"/>
+                  <line x1="200" y1="0" x2="200" y2="460" stroke="rgba(57,255,20,0.06)" stroke-width="1"/>
+                  <line x1="280" y1="0" x2="280" y2="460" stroke="rgba(57,255,20,0.06)" stroke-width="1"/>
+                  <line x1="360" y1="0" x2="360" y2="460" stroke="rgba(57,255,20,0.06)" stroke-width="1"/>
+                  <line x1="0" y1="60" x2="380" y2="60" stroke="rgba(57,255,20,0.06)" stroke-width="1"/>
+                  <line x1="0" y1="140" x2="380" y2="140" stroke="rgba(57,255,20,0.06)" stroke-width="1"/>
+                  <line x1="0" y1="220" x2="380" y2="220" stroke="rgba(57,255,20,0.06)" stroke-width="1"/>
+                  <line x1="0" y1="300" x2="380" y2="300" stroke="rgba(57,255,20,0.06)" stroke-width="1"/>
+                  <line x1="0" y1="380" x2="380" y2="380" stroke="rgba(57,255,20,0.06)" stroke-width="1"/>
+                  <!-- Document card -->
+                  <rect x="50" y="60" width="280" height="180" rx="8" fill="rgba(57,255,20,0.04)" stroke="rgba(57,255,20,0.18)" stroke-width="1"/>
+                  <rect x="70" y="90" width="100" height="8" rx="2" fill="rgba(57,255,20,0.5)"/>
+                  <rect x="70" y="110" width="240" height="5" rx="2" fill="rgba(255,255,255,0.1)"/>
+                  <rect x="70" y="122" width="200" height="5" rx="2" fill="rgba(255,255,255,0.07)"/>
+                  <rect x="70" y="134" width="220" height="5" rx="2" fill="rgba(255,255,255,0.05)"/>
+                  <rect x="70" y="146" width="180" height="5" rx="2" fill="rgba(255,255,255,0.07)"/>
+                  <rect x="70" y="158" width="210" height="5" rx="2" fill="rgba(255,255,255,0.05)"/>
+                  <rect x="70" y="190" width="72" height="28" rx="4" fill="rgba(57,255,20,0.15)" stroke="rgba(57,255,20,0.5)" stroke-width="1"/>
+                  <text x="106" y="208" font-size="9" fill="rgba(57,255,20,1)" text-anchor="middle" font-family="monospace" font-weight="bold">SIGN</text>
+                  <rect x="154" y="190" width="72" height="28" rx="4" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+                  <text x="190" y="208" font-size="9" fill="rgba(255,255,255,0.5)" text-anchor="middle" font-family="monospace">REVIEW</text>
+                  <!-- AI brain circles -->
+                  <circle cx="190" cy="360" r="72" fill="rgba(57,255,20,0.03)" stroke="rgba(57,255,20,0.12)" stroke-width="1" stroke-dasharray="4 4"/>
+                  <circle cx="190" cy="360" r="48" fill="rgba(57,255,20,0.05)" stroke="rgba(57,255,20,0.2)" stroke-width="1"/>
+                  <circle cx="190" cy="360" r="24" fill="rgba(57,255,20,0.12)" stroke="rgba(57,255,20,0.5)" stroke-width="1.5"/>
+                  <text x="190" y="365" font-size="11" fill="rgba(57,255,20,1)" text-anchor="middle" font-family="monospace" font-weight="bold">AI</text>
+                  <!-- Connecting lines -->
+                  <line x1="70" y1="280" x2="150" y2="316" stroke="rgba(57,255,20,0.2)" stroke-width="1" stroke-dasharray="3 3"/>
+                  <line x1="310" y1="280" x2="230" y2="316" stroke="rgba(57,255,20,0.2)" stroke-width="1" stroke-dasharray="3 3"/>
+                  <!-- Small nodes -->
+                  <circle cx="70" cy="276" r="4" fill="rgba(57,255,20,0.4)"/>
+                  <circle cx="310" cy="276" r="4" fill="rgba(57,255,20,0.4)"/>
+                  <circle cx="190" cy="272" r="4" fill="rgba(57,255,20,0.6)"/>
+                  <line x1="190" y1="272" x2="190" y2="316" stroke="rgba(57,255,20,0.3)" stroke-width="1"/>
+                </svg>
+              </div>
+              <div class="story__badge" aria-label="40 years in the trades">
+                <span class="story__badge-num">40</span>
+                <span class="story__badge-text">Years in the<br>trades</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="story__content">
+            <div class="section-label reveal-up">Our Story</div>
+            <h2 class="section-heading reveal-up" id="story-heading">
+              The System Nobody<br>Ever Handed You
+            </h2>
+            <div class="story__body reveal-up" style="--delay:.1s">
+              <p>I spent forty years inside a real construction business. I watched skilled contractors — people who were genuinely great at their craft — lose bids to competitors with worse workmanship and better paperwork.</p>
+              <p>The skill was never the problem. Nobody ever handed them the system. Now I do.</p>
+              <p>Steel &amp; Stiletto Consulting exists because great tradespeople deserve a back-end that matches what they build. We bring AI, automation, and business strategy directly into your operation — not theory, not templates built for someone else's business. Your trade, your state, your situation.</p>
+            </div>
+            <ul class="story__highlights reveal-up" style="--delay:.2s" aria-label="Key points">
+              <li class="story__highlight">
+                <div class="story__highlight-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M2.5 9l4 4 8-8" stroke="#39FF14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </div>
+                40 years of real, field-tested experience in construction
+              </li>
+              <li class="story__highlight">
+                <div class="story__highlight-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M2.5 9l4 4 8-8" stroke="#39FF14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </div>
+                Built for your specific trade — not a generic business template
+              </li>
+              <li class="story__highlight">
+                <div class="story__highlight-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M2.5 9l4 4 8-8" stroke="#39FF14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </div>
+                Results you see in 90 days — not 90 months
+              </li>
+              <li class="story__highlight">
+                <div class="story__highlight-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M2.5 9l4 4 8-8" stroke="#39FF14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </div>
+                Remote or in-person — Newberry, SC or anywhere via Zoom
+              </li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================
+         WHY CHOOSE US
+    ================================================ -->
+    <section class="why section" id="why" aria-labelledby="why-heading">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <div class="section-label">Why Steel &amp; Stiletto</div>
+          <h2 class="section-heading" id="why-heading">
+            We've Been in the Field.<br>Not Just on a Whiteboard.
+          </h2>
+          <p class="section-sub">Every piece of advice comes from a place of real experience. We know what it costs when a job bleeds money. We know what it looks like to chase a customer for payment.</p>
+        </div>
+
+        <div class="why__grid">
+
+          <div class="why__card card reveal-up">
+            <div class="why__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                <path d="M14 3L3 8.5v7C3 21.3 8.1 26.5 14 28c5.9-1.5 11-6.7 11-12.5v-7L14 3z" stroke="#39FF14" stroke-width="1.5" stroke-linejoin="round"/>
+                <path d="M10 14l2.5 2.5L18 11" stroke="#39FF14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="why__title">40 Years in the Field</h3>
+            <p class="why__text">Not a consultant who read about construction. Someone who lived it. We don't sell theory — we bring tested systems from inside the trade.</p>
+          </div>
+
+          <div class="why__card card reveal-up" style="--delay:.08s">
+            <div class="why__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                <circle cx="14" cy="14" r="11" stroke="#39FF14" stroke-width="1.5"/>
+                <path d="M10 14c0-2.21 1.79-4 4-4s4 1.79 4 4-1.79 4-4 4" stroke="#39FF14" stroke-width="1.5" stroke-linecap="round"/>
+                <circle cx="14" cy="14" r="1.5" fill="#39FF14"/>
+                <path d="M14 7v1.5M14 19.5V21M7 14h1.5M19.5 14H21" stroke="#39FF14" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="why__title">AI Built for Your Trade</h3>
+            <p class="why__text">We use Claude AI — loaded with your specific trade, your state, your pricing, and your tone. Every answer is built for your business, not a generic one.</p>
+          </div>
+
+          <div class="why__card card reveal-up" style="--delay:.16s">
+            <div class="why__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                <path d="M4 18l7-7 5 5 8-10" stroke="#39FF14" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="25" cy="7" r="2.5" fill="rgba(57,255,20,.15)" stroke="#39FF14" stroke-width="1.5"/>
+                <path d="M4 24h20" stroke="#39FF14" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="why__title">Real Results in 90 Days</h3>
+            <p class="why__text">Most clients recover more than their consulting fee within 90 days. We measure success in dollars and hours saved — not deliverables and slide decks.</p>
+          </div>
+
+          <div class="why__card card reveal-up" style="--delay:.24s">
+            <div class="why__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                <rect x="3" y="7" width="22" height="14" rx="3" stroke="#39FF14" stroke-width="1.5"/>
+                <path d="M3 12h22" stroke="#39FF14" stroke-width="1.5"/>
+                <path d="M8 17h6M8 19.5h4" stroke="#39FF14" stroke-width="1.5" stroke-linecap="round"/>
+                <circle cx="21" cy="18" r="3" fill="rgba(57,255,20,.1)" stroke="#39FF14" stroke-width="1.5"/>
+                <path d="M20 18l.8.8 2-2" stroke="#39FF14" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="why__title">Replace 5 Apps With One</h3>
+            <p class="why__text">One Claude setup can replace your CRM, estimate software, follow-up system, and training docs. Cancel five subscriptions, keep one — at $20/month.</p>
+          </div>
+
+          <div class="why__card card reveal-up" style="--delay:.32s">
+            <div class="why__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                <path d="M14 4C9.58 4 6 7.58 6 12c0 6.1 8 18 8 18s8-11.9 8-18c0-4.42-3.58-8-8-8z" stroke="#39FF14" stroke-width="1.5"/>
+                <circle cx="14" cy="12" r="2.5" stroke="#39FF14" stroke-width="1.5"/>
+                <rect x="18" y="18" width="9" height="7" rx="2" fill="rgba(57,255,20,.1)" stroke="#39FF14" stroke-width="1.5"/>
+                <circle cx="22.5" cy="16.5" r="1" fill="#39FF14"/>
+              </svg>
+            </div>
+            <h3 class="why__title">Remote or In-Person</h3>
+            <p class="why__text">Work with us over Zoom from anywhere in the country, or visit us in Newberry, SC. Same setup, same results, same systems either way.</p>
+          </div>
+
+          <div class="why__card card reveal-up" style="--delay:.4s">
+            <div class="why__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                <path d="M7 14h14M7 9h14M7 19h9" stroke="#39FF14" stroke-width="1.5" stroke-linecap="round"/>
+                <circle cx="23" cy="19" r="3.5" fill="rgba(57,255,20,.1)" stroke="#39FF14" stroke-width="1.5"/>
+                <path d="M21.5 19l1.2 1.2 2.4-2.4" stroke="#39FF14" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="why__title">Plain English, Always</h3>
+            <p class="why__text">No tech jargon. No consultant-speak. We explain everything in language that makes sense on a job site — and we never charge you a billable hour for a question.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================
+         SERVICES
+    ================================================ -->
+    <section class="services section" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <div class="section-label">What We Do</div>
+          <h2 class="section-heading" id="services-heading">
+            Systems That Make<br>Your Business Run
+          </h2>
+          <p class="section-sub">Every service is built around one goal: get you out of the weeds and into the CEO seat you earned.</p>
+        </div>
+
+        <div class="services__grid">
+
+          <article class="svc-card card reveal-up" aria-labelledby="svc1-title">
+            <div class="svc-card__num" aria-hidden="true">01</div>
+            <div class="svc-card__icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                <circle cx="18" cy="13" r="9" stroke="#39FF14" stroke-width="1.5"/>
+                <path d="M13 13c0-2.76 2.24-5 5-5s5 2.24 5 5" stroke="#39FF14" stroke-width="1.5" stroke-linecap="round"/>
+                <circle cx="18" cy="13" r="2" fill="#39FF14"/>
+                <path d="M7 30c0-4 4.92-7 11-7s11 3 11 7" stroke="#39FF14" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="svc-card__title" id="svc1-title">Claude AI Setup &amp; Training</h3>
+            <p class="svc-card__text">Custom AI workflows that handle lead follow-up, job scheduling, estimate delivery, and customer communication automatically. Stop doing manually what a system can do 24/7.</p>
+            <div class="svc-card__tags">
+              <span class="tag">AI Automation</span>
+              <span class="tag">Lead Follow-up</span>
+              <span class="tag">Scheduling</span>
+            </div>
+          </article>
+
+          <article class="svc-card card reveal-up" style="--delay:.08s" aria-labelledby="svc2-title">
+            <div class="svc-card__num" aria-hidden="true">02</div>
+            <div class="svc-card__icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                <path d="M18 4L6 10v7c0 7.73 6.63 14.5 12 16 5.37-1.5 12-8.27 12-16v-7L18 4z" stroke="#39FF14" stroke-width="1.5" stroke-linejoin="round"/>
+                <path d="M13 18l3.5 3.5 7-7" stroke="#39FF14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="svc-card__title" id="svc2-title">Contractor Coaching</h3>
+            <p class="svc-card__text">One-on-one coaching built specifically for trades business owners — pricing strategy, crew management, sales process, and growth planning. No generic advice, just what works in the field.</p>
+            <div class="svc-card__tags">
+              <span class="tag">1-on-1 Sessions</span>
+              <span class="tag">Pricing Strategy</span>
+              <span class="tag">Sales Process</span>
+            </div>
+          </article>
+
+          <article class="svc-card card reveal-up" style="--delay:.16s" aria-labelledby="svc3-title">
+            <div class="svc-card__num" aria-hidden="true">03</div>
+            <div class="svc-card__icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                <rect x="5" y="7" width="26" height="22" rx="3" stroke="#39FF14" stroke-width="1.5"/>
+                <path d="M11 14h14M11 19h9M11 24h5" stroke="#39FF14" stroke-width="1.5" stroke-linecap="round"/>
+                <path d="M26 21l2.5 2.5 4.5-4.5" stroke="#39FF14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="svc-card__title" id="svc3-title">Bid &amp; Pricing Templates</h3>
+            <p class="svc-card__text">Done-for-you bidding templates that protect your margins and look professional to customers. Built on real contractor math — not guesswork. Know your numbers every single time.</p>
+            <div class="svc-card__tags">
+              <span class="tag">Job Costing</span>
+              <span class="tag">Estimates</span>
+              <span class="tag">Proposals</span>
+            </div>
+          </article>
+
+          <article class="svc-card card reveal-up" style="--delay:.08s" aria-labelledby="svc4-title">
+            <div class="svc-card__num" aria-hidden="true">04</div>
+            <div class="svc-card__icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                <path d="M7 26l7-9 5 5 9-12" stroke="#39FF14" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="31" cy="9" r="3.5" fill="rgba(57,255,20,.1)" stroke="#39FF14" stroke-width="1.5"/>
+                <path d="M5 31h26" stroke="#39FF14" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="svc-card__title" id="svc4-title">Revenue Recovery Program</h3>
+            <p class="svc-card__text">If you're leaving money on the table with slow follow-up, unbilled change orders, or underpriced jobs — we find it and fix it. Most clients recover more than their fee in the first 90 days.</p>
+            <div class="svc-card__tags">
+              <span class="tag">Change Orders</span>
+              <span class="tag">Invoice Recovery</span>
+              <span class="tag">Margin Analysis</span>
+            </div>
+          </article>
+
+          <article class="svc-card card reveal-up" style="--delay:.16s" aria-labelledby="svc5-title">
+            <div class="svc-card__num" aria-hidden="true">05</div>
+            <div class="svc-card__icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                <path d="M9 5h13l9 9v17H9V5z" stroke="#39FF14" stroke-width="1.5" stroke-linejoin="round"/>
+                <path d="M22 5v9h9" stroke="#39FF14" stroke-width="1.5" stroke-linejoin="round"/>
+                <path d="M14 18h8M14 23h6" stroke="#39FF14" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="svc-card__title" id="svc5-title">Business Formation Docs</h3>
+            <p class="svc-card__text">Contracts, subcontractor agreements, lien waivers, scope of work templates — the legal and operational paperwork your business needs, built for the trades, written in plain English.</p>
+            <div class="svc-card__tags">
+              <span class="tag">Contracts</span>
+              <span class="tag">Lien Waivers</span>
+              <span class="tag">SOW Templates</span>
+            </div>
+          </article>
+
+          <article class="svc-card card reveal-up" style="--delay:.24s" aria-labelledby="svc6-title">
+            <div class="svc-card__num" aria-hidden="true">06</div>
+            <div class="svc-card__icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                <rect x="3" y="7" width="30" height="22" rx="4" stroke="#39FF14" stroke-width="1.5"/>
+                <path d="M3 15h30" stroke="#39FF14" stroke-width="1.5"/>
+                <circle cx="11" cy="24" r="3" stroke="#39FF14" stroke-width="1.5"/>
+                <path d="M19 22h10M19 26h7" stroke="#39FF14" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="svc-card__title" id="svc6-title">GHL Setup &amp; Management</h3>
+            <p class="svc-card__text">GoHighLevel is the most powerful CRM for contractors — when it's set up right. We build and manage your entire GHL system: pipelines, automations, landing pages, and review campaigns. Done for you.</p>
+            <div class="svc-card__tags">
+              <span class="tag">CRM</span>
+              <span class="tag">Pipelines</span>
+              <span class="tag">Automations</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================
+         HOW IT WORKS
+    ================================================ -->
+    <section class="process section" id="process" aria-labelledby="process-heading">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <div class="section-label">How It Works</div>
+          <h2 class="section-heading" id="process-heading">Simple. Fast. Real Results.</h2>
+          <p class="section-sub">No long discovery phases. No 12-week programs before you see anything. We get to work fast.</p>
+        </div>
+
+        <div class="steps" aria-label="Process steps">
+          <div class="step reveal-up">
+            <div class="step__marker"><span class="step__num" aria-hidden="true">01</span></div>
+            <div class="step__body card">
+              <h3 class="step__title">Strategy Call</h3>
+              <p class="step__text">We start with a free 30-minute call — no pitch, just listening. We want to understand your trade, your problems, and your numbers before we recommend anything.</p>
+              <span class="step__badge">Free · 30 Minutes</span>
+            </div>
+          </div>
+          <div class="step reveal-up" style="--delay:.12s">
+            <div class="step__marker"><span class="step__num" aria-hidden="true">02</span></div>
+            <div class="step__body card">
+              <h3 class="step__title">Setup &amp; Build</h3>
+              <p class="step__text">We build your system — Claude AI setup, documents, templates, automations — in structured sessions. You're using real tools on real jobs by end of week one.</p>
+              <span class="step__badge">1–3 Weeks</span>
+            </div>
+          </div>
+          <div class="step reveal-up" style="--delay:.24s">
+            <div class="step__marker"><span class="step__num" aria-hidden="true">03</span></div>
+            <div class="step__body card">
+              <h3 class="step__title">You Run It</h3>
+              <p class="step__text">We hand you a system you actually own. No monthly fees to us, no lock-in. You leave with the tools, the templates, and the confidence to use them.</p>
+              <span class="step__badge">You Own Everything</span>
+            </div>
+          </div>
+          <div class="step reveal-up" style="--delay:.36s">
+            <div class="step__marker"><span class="step__num" aria-hidden="true">04</span></div>
+            <div class="step__body card">
+              <h3 class="step__title">Scale Up</h3>
+              <p class="step__text">When you're ready to go deeper — full automation, sub-agents, a built-for-you CRM and website — we're here. Most clients come back for Tier 2 within 60 days.</p>
+              <span class="step__badge">Optional Next Level</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================
+         CASE STUDIES / PORTFOLIO
+    ================================================ -->
+    <section class="cases section" id="portfolio" aria-labelledby="cases-heading">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <div class="section-label">Case Studies</div>
+          <h2 class="section-heading" id="cases-heading">Real Contractors.<br>Real Results.</h2>
+          <p class="section-sub">These aren't hypothetical wins. These are contractors who had the skill and finally got the system to match it.</p>
+        </div>
+
+        <div class="cases__grid">
+
+          <article class="case-card card reveal-up" aria-labelledby="case1-title">
+            <div class="case-card__head">
+              <span class="case-card__industry">Drywall &amp; Framing</span>
+              <span class="case-card__timeline">90 Days</span>
+            </div>
+            <h3 class="case-card__title" id="case1-title">From $1,200 Jobs to a $63,000 Contract</h3>
+            <p class="case-card__text">A specialty contractor averaging $1,200 per job — no LLC, no contracts, no system. After 90 days: a fully formed framing company with a $63,000 signed contract. The skill was always there. We built the business around it.</p>
+            <div class="case-card__metrics">
+              <div class="case-card__metric">
+                <span class="case-card__metric-val">5,150%</span>
+                <span class="case-card__metric-label">Revenue Increase</span>
+              </div>
+              <div class="case-card__metric">
+                <span class="case-card__metric-val">$63K</span>
+                <span class="case-card__metric-label">First Contract</span>
+              </div>
+              <div class="case-card__metric">
+                <span class="case-card__metric-val">90</span>
+                <span class="case-card__metric-label">Days to Result</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="case-card card reveal-up" style="--delay:.12s" aria-labelledby="case2-title">
+            <div class="case-card__head">
+              <span class="case-card__industry">Roofing Contractor</span>
+              <span class="case-card__timeline">60 Days</span>
+            </div>
+            <h3 class="case-card__title" id="case2-title">Automated Follow-Up Filled the Calendar</h3>
+            <p class="case-card__text">Leads were coming in but going cold. No follow-up system — just a contractor too busy on the roof to make calls. We built an automated Claude sequence that sent the right message at the right time. Booked jobs up 40% in 60 days.</p>
+            <div class="case-card__metrics">
+              <div class="case-card__metric">
+                <span class="case-card__metric-val">40%</span>
+                <span class="case-card__metric-label">More Booked Jobs</span>
+              </div>
+              <div class="case-card__metric">
+                <span class="case-card__metric-val">0 hrs</span>
+                <span class="case-card__metric-label">Added to Day</span>
+              </div>
+              <div class="case-card__metric">
+                <span class="case-card__metric-val">60</span>
+                <span class="case-card__metric-label">Days to Result</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="case-card card reveal-up" style="--delay:.24s" aria-labelledby="case3-title">
+            <div class="case-card__head">
+              <span class="case-card__industry">General Contractor</span>
+              <span class="case-card__timeline">30 Days</span>
+            </div>
+            <h3 class="case-card__title" id="case3-title">Canceled 5 Software Subscriptions, Kept One</h3>
+            <p class="case-card__text">Running five different tools — CRM, estimating app, follow-up system, document builder, email marketing. After one Claude setup session, four of the five were canceled. One subscription now does the work of all of them. Monthly cost dropped 80%.</p>
+            <div class="case-card__metrics">
+              <div class="case-card__metric">
+                <span class="case-card__metric-val">80%</span>
+                <span class="case-card__metric-label">Cost Reduction</span>
+              </div>
+              <div class="case-card__metric">
+                <span class="case-card__metric-val">5→1</span>
+                <span class="case-card__metric-label">Tools Consolidated</span>
+              </div>
+              <div class="case-card__metric">
+                <span class="case-card__metric-val">30</span>
+                <span class="case-card__metric-label">Days to Complete</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================
+         STATISTICS
+    ================================================ -->
+    <section class="stats section" aria-label="Key statistics">
+      <div class="container">
+        <div class="stats__grid">
+          <div class="stats__item reveal-up">
+            <div class="stats__val"><span class="counter" data-target="40" data-suffix="+">0</span></div>
+            <div class="stats__label">Years in Construction</div>
+          </div>
+          <div class="stats__item reveal-up" style="--delay:.1s">
+            <div class="stats__val"><span class="stats__pre">$</span><span class="counter" data-target="63" data-suffix="K+">0</span></div>
+            <div class="stats__label">Largest Single Client Win</div>
+          </div>
+          <div class="stats__item reveal-up" style="--delay:.2s">
+            <div class="stats__val"><span class="counter" data-target="90" data-suffix="%">0</span></div>
+            <div class="stats__label">Client Satisfaction Rate</div>
+          </div>
+          <div class="stats__item reveal-up" style="--delay:.3s">
+            <div class="stats__val"><span class="counter" data-target="5" data-suffix="x">0</span></div>
+            <div class="stats__label">Avg. Apps Replaced</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================
+         TESTIMONIALS
+    ================================================ -->
+    <section class="testimonials section" id="testimonials" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <div class="section-label">What They Say</div>
+          <h2 class="section-heading" id="testimonials-heading">Contractors Who Stopped<br>Winging It</h2>
+        </div>
+
+        <div class="testimonials__wrap reveal-up" style="--delay:.1s">
+          <div class="testimonials__slider" role="region" aria-label="Testimonials">
+            <div class="testimonials__track" id="testimonialsTrack">
+
+              <div class="testimonial card" role="article" aria-label="Testimonial from Marcus R.">
+                <div class="testimonial__stars" aria-label="5 out of 5 stars">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="#39FF14" aria-hidden="true"><path d="M8 1l1.8 3.6L14 5.4l-3 2.9.7 4.1L8 10.3l-3.7 2.1.7-4.1-3-2.9 4.2-.8L8 1z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="#39FF14" aria-hidden="true"><path d="M8 1l1.8 3.6L14 5.4l-3 2.9.7 4.1L8 10.3l-3.7 2.1.7-4.1-3-2.9 4.2-.8L8 1z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="#39FF14" aria-hidden="true"><path d="M8 1l1.8 3.6L14 5.4l-3 2.9.7 4.1L8 10.3l-3.7 2.1.7-4.1-3-2.9 4.2-.8L8 1z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="#39FF14" aria-hidden="true"><path d="M8 1l1.8 3.6L14 5.4l-3 2.9.7 4.1L8 10.3l-3.7 2.1.7-4.1-3-2.9 4.2-.8L8 1z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="#39FF14" aria-hidden="true"><path d="M8 1l1.8 3.6L14 5.4l-3 2.9.7 4.1L8 10.3l-3.7 2.1.7-4.1-3-2.9 4.2-.8L8 1z"/></svg>
+                </div>
+                <blockquote class="testimonial__quote">
+                  <p>"I've been in roofing for 22 years and never had a system for anything. Now I've got automated follow-up, a real proposal template, and I canceled three apps I was paying for. The ROI was there before month two was even done."</p>
+                </blockquote>
+                <div class="testimonial__author">
+                  <div class="testimonial__avatar" aria-hidden="true">MR</div>
+                  <div class="testimonial__meta">
+                    <strong>Marcus R.</strong>
+                    <span>Roofing Contractor · Georgia</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="testimonial card" role="article" aria-label="Testimonial from Derek T.">
+                <div class="testimonial__stars" aria-label="5 out of 5 stars">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="#39FF14" aria-hidden="true"><path d="M8 1l1.8 3.6L14 5.4l-3 2.9.7 4.1L8 10.3l-3.7 2.1.7-4.1-3-2.9 4.2-.8L8 1z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="#39FF14" aria-hidden="true"><path d="M8 1l1.8 3.6L14 5.4l-3 2.9.7 4.1L8 10.3l-3.7 2.1.7-4.1-3-2.9 4.2-.8L8 1z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="#39FF14" aria-hidden="true"><path d="M8 1l1.8 3.6L14 5.4l-3 2.9.7 4.1L8 10.3l-3.7 2.1.7-4.1-3-2.9 4.2-.8L8 1z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="#39FF14" aria-hidden="true"><path d="M8 1l1.8 3.6L14 5.4l-3 2.9.7 4.1L8 10.3l-3.7 2.1.7-4.1-3-2.9 4.2-.8L8 1z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="#39FF14" aria-hidden="true"><path d="M8 1l1.8 3.6L14 5.4l-3 2.9.7 4.1L8 10.3l-3.7 2.1.7-4.1-3-2.9 4.2-.8L8 1z"/></svg>
+                </div>
+                <blockquote class="testimonial__quote">
+                  <p>"I went into our first session thinking Claude was just a smarter Google. I came out with a full business plan, a lien waiver, and a demand letter — all written to my specifications, in one morning. I still can't believe what this thing can do."</p>
+                </blockquote>
+                <div class="testimonial__author">
+                  <div class="testimonial__avatar" aria-hidden="true">DT</div>
+                  <div class="testimonial__meta">
+                    <strong>Derek T.</strong>
+                    <span>General Contractor · South Carolina</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="testimonial card" role="article" aria-label="Testimonial from James B.">
+                <div class="testimonial__stars" aria-label="5 out of 5 stars">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="#39FF14" aria-hidden="true"><path d="M8 1l1.8 3.6L14 5.4l-3 2.9.7 4.1L8 10.3l-3.7 2.1.7-4.1-3-2.9 4.2-.8L8 1z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="#39FF14" aria-hidden="true"><path d="M8 1l1.8 3.6L14 5.4l-3 2.9.7 4.1L8 10.3l-3.7 2.1.7-4.1-3-2.9 4.2-.8L8 1z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="#39FF14" aria-hidden="true"><path d="M8 1l1.8 3.6L14 5.4l-3 2.9.7 4.1L8 10.3l-3.7 2.1.7-4.1-3-2.9 4.2-.8L8 1z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="#39FF14" aria-hidden="true"><path d="M8 1l1.8 3.6L14 5.4l-3 2.9.7 4.1L8 10.3l-3.7 2.1.7-4.1-3-2.9 4.2-.8L8 1z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="#39FF14" aria-hidden="true"><path d="M8 1l1.8 3.6L14 5.4l-3 2.9.7 4.1L8 10.3l-3.7 2.1.7-4.1-3-2.9 4.2-.8L8 1z"/></svg>
+                </div>
+                <blockquote class="testimonial__quote">
+                  <p>"She built me a change order system that saved me $8,400 in the first month. One month. I've been in the trades fifteen years and never had a contract that held up the way these do. She knows this world."</p>
+                </blockquote>
+                <div class="testimonial__author">
+                  <div class="testimonial__avatar" aria-hidden="true">JB</div>
+                  <div class="testimonial__meta">
+                    <strong>James B.</strong>
+                    <span>Electrical Contractor · North Carolina</span>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+
+            <div class="testimonials__controls" aria-label="Testimonial navigation">
+              <button class="testimonials__btn" id="prevTestimonial" aria-label="Previous testimonial">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M11 4L6 9l5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <div class="testimonials__dots" id="testimonialDots" role="tablist" aria-label="Jump to testimonial"></div>
+              <button class="testimonials__btn" id="nextTestimonial" aria-label="Next testimonial">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M7 4l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================
+         PROCESS TIMELINE
+    ================================================ -->
+    <section class="timeline section" id="timeline" aria-labelledby="timeline-heading">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <div class="section-label">Process Timeline</div>
+          <h2 class="section-heading" id="timeline-heading">What Your First Month<br>Looks Like</h2>
+        </div>
+
+        <div class="timeline__track" aria-label="Monthly timeline">
+
+          <div class="tl-item reveal-up">
+            <div class="tl-item__marker">
+              <div class="tl-item__dot" aria-hidden="true"></div>
+              <span class="tl-item__week">Week 1</span>
+            </div>
+            <div class="tl-item__card card">
+              <h3 class="tl-item__title">Strategy &amp; Setup</h3>
+              <p class="tl-item__text">Strategy call, business audit, Claude project configuration. We load your business — trade, state, pricing, tone — so it knows exactly who you are. Five core documents started.</p>
+              <ul class="tl-item__list">
+                <li>Free strategy call</li>
+                <li>Claude Project configured</li>
+                <li>Business context loaded</li>
+                <li>First documents drafted</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="tl-item reveal-up" style="--delay:.12s">
+            <div class="tl-item__marker">
+              <div class="tl-item__dot" aria-hidden="true"></div>
+              <span class="tl-item__week">Week 2</span>
+            </div>
+            <div class="tl-item__card card">
+              <h3 class="tl-item__title">Documents &amp; Templates</h3>
+              <p class="tl-item__text">Full contract, scope of work, change order, demand letter, and estimate template — all built to your exact trade and state. You start using them on live jobs.</p>
+              <ul class="tl-item__list">
+                <li>Contract suite completed</li>
+                <li>Estimate &amp; bid templates</li>
+                <li>Change order system</li>
+                <li>Customer follow-up scripts</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="tl-item reveal-up" style="--delay:.24s">
+            <div class="tl-item__marker">
+              <div class="tl-item__dot" aria-hidden="true"></div>
+              <span class="tl-item__week">Week 3</span>
+            </div>
+            <div class="tl-item__card card">
+              <h3 class="tl-item__title">Automation &amp; Integration</h3>
+              <p class="tl-item__text">Lead tracking, automated follow-up, Gmail organization, and weekly operating checklist. Your business starts running on a system instead of memory.</p>
+              <ul class="tl-item__list">
+                <li>Lead tracker built</li>
+                <li>Automated follow-up live</li>
+                <li>Gmail workflow set up</li>
+                <li>Weekly ops checklist</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="tl-item reveal-up" style="--delay:.36s">
+            <div class="tl-item__marker">
+              <div class="tl-item__dot" aria-hidden="true"></div>
+              <span class="tl-item__week">Week 4</span>
+            </div>
+            <div class="tl-item__card card">
+              <h3 class="tl-item__title">Review &amp; Optimize</h3>
+              <p class="tl-item__text">We review what's working, close any gaps, and hand you everything you need to keep building. Most clients decide to move to Tier 2 at this point.</p>
+              <ul class="tl-item__list">
+                <li>Full system audit</li>
+                <li>Results review</li>
+                <li>Training &amp; full handoff</li>
+                <li>Tier 2 planning (optional)</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================
+         PRICING
+    ================================================ -->
+    <section class="pricing section" id="pricing" aria-labelledby="pricing-heading">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <div class="section-label">Investment</div>
+          <h2 class="section-heading" id="pricing-heading">Straightforward Pricing.<br>No Surprises.</h2>
+          <p class="section-sub">You own everything we build. No monthly fees to us. No lock-in. Just a system that runs your business.</p>
+        </div>
+
+        <div class="pricing__grid">
+
+          <div class="price-card card reveal-up" aria-labelledby="price1-title">
+            <div class="price-card__header">
+              <span class="price-card__tier">Quick Start</span>
+              <div class="price-card__amount">
+                <span class="price-card__curr" aria-hidden="true">$</span>
+                <span class="price-card__num">297</span>
+              </div>
+              <p class="price-card__term">One-time · 90 Minutes</p>
+            </div>
+            <ul class="price-card__features" aria-label="Quick Start features">
+              <li><svg aria-hidden="true" width="15" height="15" viewBox="0 0 15 15" fill="none"><path d="M2.5 7.5l3 3 7-7" stroke="#39FF14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>90-minute Zoom session</li>
+              <li><svg aria-hidden="true" width="15" height="15" viewBox="0 0 15 15" fill="none"><path d="M2.5 7.5l3 3 7-7" stroke="#39FF14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Claude installed &amp; configured</li>
+              <li><svg aria-hidden="true" width="15" height="15" viewBox="0 0 15 15" fill="none"><path d="M2.5 7.5l3 3 7-7" stroke="#39FF14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>One real business problem solved</li>
+              <li><svg aria-hidden="true" width="15" height="15" viewBox="0 0 15 15" fill="none"><path d="M2.5 7.5l3 3 7-7" stroke="#39FF14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Know if it's worth it before spending more</li>
+            </ul>
+            <a href="#contact" class="btn btn--outline btn--full" id="price1-title">Get Started</a>
+          </div>
+
+          <div class="price-card card price-card--featured reveal-up" style="--delay:.08s" aria-labelledby="price2-title">
+            <div class="price-card__badge">Most Popular</div>
+            <div class="price-card__header">
+              <span class="price-card__tier">Tier One</span>
+              <div class="price-card__amount">
+                <span class="price-card__curr" aria-hidden="true">$</span>
+                <span class="price-card__num">997</span>
+              </div>
+              <p class="price-card__term">3 Sessions · 1 Week</p>
+            </div>
+            <ul class="price-card__features" aria-label="Tier One features">
+              <li><svg aria-hidden="true" width="15" height="15" viewBox="0 0 15 15" fill="none"><path d="M2.5 7.5l3 3 7-7" stroke="#39FF14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>3 structured Zoom sessions</li>
+              <li><svg aria-hidden="true" width="15" height="15" viewBox="0 0 15 15" fill="none"><path d="M2.5 7.5l3 3 7-7" stroke="#39FF14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>5 core business documents built</li>
+              <li><svg aria-hidden="true" width="15" height="15" viewBox="0 0 15 15" fill="none"><path d="M2.5 7.5l3 3 7-7" stroke="#39FF14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Using Claude on live jobs by Friday</li>
+              <li><svg aria-hidden="true" width="15" height="15" viewBox="0 0 15 15" fill="none"><path d="M2.5 7.5l3 3 7-7" stroke="#39FF14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Lead tracking system</li>
+              <li><svg aria-hidden="true" width="15" height="15" viewBox="0 0 15 15" fill="none"><path d="M2.5 7.5l3 3 7-7" stroke="#39FF14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Daily workflow habit established</li>
+            </ul>
+            <a href="#contact" class="btn btn--primary btn--full" id="price2-title">Book Tier One</a>
+          </div>
+
+          <div class="price-card card reveal-up" style="--delay:.16s" aria-labelledby="price3-title">
+            <div class="price-card__header">
+              <span class="price-card__tier">Tier Two</span>
+              <div class="price-card__amount">
+                <span class="price-card__curr" aria-hidden="true">$</span>
+                <span class="price-card__num">2,997</span>
+              </div>
+              <p class="price-card__term">2–3 Weeks · Full Build</p>
+            </div>
+            <ul class="price-card__features" aria-label="Tier Two features">
+              <li><svg aria-hidden="true" width="15" height="15" viewBox="0 0 15 15" fill="none"><path d="M2.5 7.5l3 3 7-7" stroke="#39FF14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Everything in Tier One</li>
+              <li><svg aria-hidden="true" width="15" height="15" viewBox="0 0 15 15" fill="none"><path d="M2.5 7.5l3 3 7-7" stroke="#39FF14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Custom CRM built for your business</li>
+              <li><svg aria-hidden="true" width="15" height="15" viewBox="0 0 15 15" fill="none"><path d="M2.5 7.5l3 3 7-7" stroke="#39FF14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Live lead-capture website</li>
+              <li><svg aria-hidden="true" width="15" height="15" viewBox="0 0 15 15" fill="none"><path d="M2.5 7.5l3 3 7-7" stroke="#39FF14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Gmail &amp; inbox automation</li>
+              <li><svg aria-hidden="true" width="15" height="15" viewBox="0 0 15 15" fill="none"><path d="M2.5 7.5l3 3 7-7" stroke="#39FF14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Training manual in your voice</li>
+              <li><svg aria-hidden="true" width="15" height="15" viewBox="0 0 15 15" fill="none"><path d="M2.5 7.5l3 3 7-7" stroke="#39FF14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Cancel 5 software subscriptions</li>
+            </ul>
+            <a href="#contact" class="btn btn--outline btn--full" id="price3-title">Book Tier Two</a>
+          </div>
+
+          <div class="price-card card price-card--enterprise reveal-up" style="--delay:.24s" aria-labelledby="price4-title">
+            <div class="price-card__header">
+              <span class="price-card__tier">Tier Three — Command Center</span>
+              <div class="price-card__amount">
+                <span class="price-card__num price-card__num--custom">Custom</span>
+              </div>
+              <p class="price-card__term">Full Build · Sub-Agent Architecture</p>
+            </div>
+            <ul class="price-card__features" aria-label="Tier Three features">
+              <li><svg aria-hidden="true" width="15" height="15" viewBox="0 0 15 15" fill="none"><path d="M2.5 7.5l3 3 7-7" stroke="#39FF14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Everything in Tier Two</li>
+              <li><svg aria-hidden="true" width="15" height="15" viewBox="0 0 15 15" fill="none"><path d="M2.5 7.5l3 3 7-7" stroke="#39FF14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Full sub-agent AI architecture</li>
+              <li><svg aria-hidden="true" width="15" height="15" viewBox="0 0 15 15" fill="none"><path d="M2.5 7.5l3 3 7-7" stroke="#39FF14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Lead intake, follow-up &amp; estimating agents</li>
+              <li><svg aria-hidden="true" width="15" height="15" viewBox="0 0 15 15" fill="none"><path d="M2.5 7.5l3 3 7-7" stroke="#39FF14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Scheduling &amp; review request agents</li>
+              <li><svg aria-hidden="true" width="15" height="15" viewBox="0 0 15 15" fill="none"><path d="M2.5 7.5l3 3 7-7" stroke="#39FF14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Full business command center</li>
+            </ul>
+            <a href="#contact" class="btn btn--primary btn--full" id="price4-title">Get Custom Quote</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================
+         FAQ
+    ================================================ -->
+    <section class="faq section" id="faq" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <div class="section-label">FAQ</div>
+          <h2 class="section-heading" id="faq-heading">Answers Before<br>You Ask</h2>
+        </div>
+
+        <div class="faq__list" role="list">
+
+          <div class="faq__item reveal-up" role="listitem">
+            <button class="faq__q" aria-expanded="false" aria-controls="faq-ans-1">
+              Do I need to be technical to use Claude?
+              <svg class="faq__chevron" aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 7.5l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="faq__a" id="faq-ans-1" hidden>
+              <p>Not at all. I'm 60 years old and not a tech person — I'm a business person who learned tech. If you can type a text message and read a reply, you can use Claude. We set it up for you and show you exactly how to use it on your actual business. No coding, no tech background needed.</p>
+            </div>
+          </div>
+
+          <div class="faq__item reveal-up" style="--delay:.05s" role="listitem">
+            <button class="faq__q" aria-expanded="false" aria-controls="faq-ans-2">
+              What trade do you specialize in?
+              <svg class="faq__chevron" aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 7.5l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="faq__a" id="faq-ans-2" hidden>
+              <p>All of them. We work with roofers, general contractors, electricians, plumbers, framers, drywall, paint, flooring, HVAC, and more. The core systems apply across every trade. What we build is loaded with your specific trade, your state, and your job types — not a generic template.</p>
+            </div>
+          </div>
+
+          <div class="faq__item reveal-up" style="--delay:.1s" role="listitem">
+            <button class="faq__q" aria-expanded="false" aria-controls="faq-ans-3">
+              How quickly will I see results?
+              <svg class="faq__chevron" aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 7.5l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="faq__a" id="faq-ans-3" hidden>
+              <p>Most clients see a tangible result — a document that saves money, a follow-up that closes a dead lead, a demand letter that gets paid — in the first session. By week one you'll be using Claude on actual jobs. Most clients recover more than their consulting fee within 90 days.</p>
+            </div>
+          </div>
+
+          <div class="faq__item reveal-up" style="--delay:.15s" role="listitem">
+            <button class="faq__q" aria-expanded="false" aria-controls="faq-ans-4">
+              Do I have to be in South Carolina?
+              <svg class="faq__chevron" aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 7.5l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="faq__a" id="faq-ans-4" hidden>
+              <p>No. Every session happens over Zoom from anywhere in the country. We screen share, you follow along, and you leave with everything set up and working on your end. If you're in the Newberry, SC area you're also welcome to come in person — same setup, same results either way.</p>
+            </div>
+          </div>
+
+          <div class="faq__item reveal-up" style="--delay:.2s" role="listitem">
+            <button class="faq__q" aria-expanded="false" aria-controls="faq-ans-5">
+              What does Claude cost on top of your consulting fee?
+              <svg class="faq__chevron" aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 7.5l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="faq__a" id="faq-ans-5" hidden>
+              <p>Claude Pro costs $20/month directly to Anthropic — that's your only ongoing cost. For most contractors, it immediately replaces $100–$300/month in other software they cancel. Our consulting fee is one-time. We don't charge monthly, and we don't lock you into anything.</p>
+            </div>
+          </div>
+
+          <div class="faq__item reveal-up" style="--delay:.25s" role="listitem">
+            <button class="faq__q" aria-expanded="false" aria-controls="faq-ans-6">
+              What is the difference between Tier 1 and Tier 2?
+              <svg class="faq__chevron" aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 7.5l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="faq__a" id="faq-ans-6" hidden>
+              <p>Tier 1 teaches you to use Claude as a daily business tool — answering questions, writing documents, managing leads. Tier 2 builds actual custom software for your business: a CRM, a website, an automated inbox system. Think of Tier 1 as getting your driver's license, and Tier 2 as building the car.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================
+         CONTACT
+    ================================================ -->
+    <section class="contact section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact__grid">
+
+          <div class="contact__info">
+            <div class="section-label reveal-up">Get in Touch</div>
+            <h2 class="section-heading reveal-up" id="contact-heading">Let's Talk About<br>Your Business</h2>
+            <p class="contact__sub reveal-up" style="--delay:.1s">
+              Book a free 30-minute strategy call. No pitch. We just want to understand your trade, your problems, and your numbers before we recommend anything.
+            </p>
+
+            <div class="contact__details reveal-up" style="--delay:.2s">
+              <div class="contact__detail">
+                <div class="contact__detail-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M2 3.5A1.5 1.5 0 013.5 2h.88A1.5 1.5 0 015.79 3l.66 1.97a1.5 1.5 0 01-.34 1.57l-1.01 1.01A9.01 9.01 0 008.44 11l1.02-1.01a1.5 1.5 0 011.57-.34L13 10.31a1.5 1.5 0 011 1.41v.78A1.5 1.5 0 0112.5 14C6.42 14 1.5 9.08 1.5 3z" stroke="#39FF14" stroke-width="1.5" stroke-linejoin="round"/></svg>
+                </div>
+                <div>
+                  <strong>Phone</strong>
+                  <a href="tel:8039454013">803-945-4013</a>
+                </div>
+              </div>
+              <div class="contact__detail">
+                <div class="contact__detail-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M2.5 6l7.5 5 7.5-5M2 5a1 1 0 011-1h14a1 1 0 011 1v10a1 1 0 01-1 1H3a1 1 0 01-1-1V5z" stroke="#39FF14" stroke-width="1.5" stroke-linejoin="round"/></svg>
+                </div>
+                <div>
+                  <strong>Email</strong>
+                  <a href="mailto:info@steelandstiletto.com">info@steelandstiletto.com</a>
+                </div>
+              </div>
+              <div class="contact__detail">
+                <div class="contact__detail-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 2C7.24 2 5 4.24 5 7c0 3.87 5 11 5 11s5-7.13 5-11c0-2.76-2.24-5-5-5z" stroke="#39FF14" stroke-width="1.5"/><circle cx="10" cy="7" r="2" stroke="#39FF14" stroke-width="1.5"/></svg>
+                </div>
+                <div>
+                  <strong>Location</strong>
+                  <span>Newberry, SC · Remote Nationwide</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact__form-wrap reveal-up" style="--delay:.15s">
+            <form class="contact__form card" id="contactForm" novalidate aria-label="Contact form">
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="fname" class="form-label">Full Name <span class="req" aria-hidden="true">*</span></label>
+                  <input type="text" id="fname" name="name" class="form-input" placeholder="John Smith" required autocomplete="name" aria-required="true" />
+                  <span class="form-error" role="alert" aria-live="polite"></span>
+                </div>
+                <div class="form-group">
+                  <label for="femail" class="form-label">Email <span class="req" aria-hidden="true">*</span></label>
+                  <input type="email" id="femail" name="email" class="form-input" placeholder="john@yourcompany.com" required autocomplete="email" aria-required="true" />
+                  <span class="form-error" role="alert" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="fphone" class="form-label">Phone</label>
+                  <input type="tel" id="fphone" name="phone" class="form-input" placeholder="803-555-0100" autocomplete="tel" />
+                </div>
+                <div class="form-group">
+                  <label for="ftrade" class="form-label">Your Trade <span class="req" aria-hidden="true">*</span></label>
+                  <select id="ftrade" name="trade" class="form-input form-select" required aria-required="true">
+                    <option value="">Select trade…</option>
+                    <option value="roofing">Roofing</option>
+                    <option value="general">General Contractor</option>
+                    <option value="electrical">Electrical</option>
+                    <option value="plumbing">Plumbing</option>
+                    <option value="hvac">HVAC</option>
+                    <option value="framing">Framing</option>
+                    <option value="drywall">Drywall / Paint</option>
+                    <option value="flooring">Flooring</option>
+                    <option value="other">Other</option>
+                  </select>
+                  <span class="form-error" role="alert" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="finterest" class="form-label">I'm Interested In</label>
+                <select id="finterest" name="interest" class="form-input form-select">
+                  <option value="">Select a service…</option>
+                  <option value="quickstart">Quick Start ($297)</option>
+                  <option value="tier1">Tier One ($997)</option>
+                  <option value="tier2">Tier Two ($2,997)</option>
+                  <option value="tier3">Tier Three (Custom)</option>
+                  <option value="unsure">Not Sure Yet</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="fmessage" class="form-label">Tell Us About Your Business</label>
+                <textarea id="fmessage" name="message" class="form-input form-textarea" placeholder="What's the biggest problem in your business right now?" rows="4"></textarea>
+              </div>
+
+              <button type="submit" class="btn btn--primary btn--full btn--lg">
+                Send Message
+                <svg class="btn__icon" aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none">
+                  <path d="M3.5 9h11M9 3.5l5.5 5.5L9 14.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+
+              <p class="form-privacy" aria-live="polite" id="formStatus">We respect your privacy. No spam, ever.</p>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================
+         SERVICE AREAS
+    ================================================ -->
+    <section class="areas section" id="areas" aria-labelledby="areas-heading">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <div class="section-label">Service Areas</div>
+          <h2 class="section-heading" id="areas-heading">We Work With Contractors<br>Across the Country</h2>
+          <p class="section-sub">Based in Newberry, South Carolina. Available nationwide via Zoom. Every session works exactly the same whether you're down the road or three states over.</p>
+        </div>
+
+        <div class="areas__grid">
+          <div class="area-card card reveal-up">
+            <div class="area-card__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M14 3C9.58 3 6 6.58 6 11c0 6.1 8 17 8 17s8-10.9 8-17c0-4.42-3.58-8-8-8z" stroke="#39FF14" stroke-width="1.5"/><circle cx="14" cy="11" r="2.5" stroke="#39FF14" stroke-width="1.5"/></svg>
+            </div>
+            <h3 class="area-card__title">In-Person</h3>
+            <p class="area-card__loc">Newberry, SC</p>
+            <p class="area-card__text">Visit our office in the Midlands region of South Carolina for hands-on, side-by-side sessions.</p>
+          </div>
+
+          <div class="area-card card reveal-up" style="--delay:.1s">
+            <div class="area-card__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><rect x="3" y="7" width="22" height="15" rx="3" stroke="#39FF14" stroke-width="1.5"/><path d="M3 13h22" stroke="#39FF14" stroke-width="1.5"/><circle cx="14" cy="18" r="1.5" fill="#39FF14"/></svg>
+            </div>
+            <h3 class="area-card__title">Remote Nationwide</h3>
+            <p class="area-card__loc">All 50 States</p>
+            <p class="area-card__text">Screen-share sessions via Zoom. You leave with everything installed and working on your end, no matter where you are.</p>
+          </div>
+
+          <div class="area-card card reveal-up" style="--delay:.2s">
+            <div class="area-card__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M14 3L3 8.5v7C3 21.3 8.1 26.5 14 28c5.9-1.5 11-6.7 11-12.5v-7L14 3z" stroke="#39FF14" stroke-width="1.5" stroke-linejoin="round"/><path d="M10 14l2.5 2.5L18 11" stroke="#39FF14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 class="area-card__title">All Trades Welcome</h3>
+            <p class="area-card__loc">Every Trade, Every State</p>
+            <p class="area-card__text">Roofing, framing, electrical, plumbing, HVAC, flooring, drywall — every trade gets a system built specifically for their business.</p>
+          </div>
+        </div>
+
+        <div class="areas__states reveal-up" style="--delay:.2s">
+          <p class="areas__states-label">Active clients in:</p>
+          <div class="areas__tags" aria-label="States with clients">
+            <span class="state-tag">South Carolina</span>
+            <span class="state-tag">North Carolina</span>
+            <span class="state-tag">Georgia</span>
+            <span class="state-tag">Tennessee</span>
+            <span class="state-tag">Virginia</span>
+            <span class="state-tag">Florida</span>
+            <span class="state-tag">Texas</span>
+            <span class="state-tag">+ Nationwide</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================
+         LATEST ARTICLES
+    ================================================ -->
+    <section class="articles section" id="articles" aria-labelledby="articles-heading">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <div class="section-label">Latest Articles</div>
+          <h2 class="section-heading" id="articles-heading">Straight Talk<br>for Contractors</h2>
+          <p class="section-sub">No fluff. No theory. Hard-won lessons from inside the trades.</p>
+        </div>
+
+        <div class="articles__grid">
+
+          <article class="article-card card reveal-up" aria-labelledby="art1-title">
+            <div class="article-card__tag">AI Strategy</div>
+            <h3 class="article-card__title" id="art1-title">The Biggest Mistake Contractors Make With Claude</h3>
+            <p class="article-card__excerpt">Type "how do I get more customers" and you get an answer that fits nobody. Tell it your trade, your state, your situation — and the answer is built for your business. Specific in, useful out.</p>
+            <div class="article-card__foot">
+              <time class="article-card__date" datetime="2026-07-04">July 4, 2026</time>
+              <a href="#" class="article-card__link" aria-label="Read: The Biggest Mistake Contractors Make With Claude">Read More →</a>
+            </div>
+          </article>
+
+          <article class="article-card card reveal-up" style="--delay:.1s" aria-labelledby="art2-title">
+            <div class="article-card__tag">Case Study</div>
+            <h3 class="article-card__title" id="art2-title">From $1,200 Jobs to a $63,000 Contract in 90 Days</h3>
+            <p class="article-card__excerpt">A specialty contractor with real skill and no system. Here's exactly what changed, what we built, and why the first signed contract came faster than either of us expected.</p>
+            <div class="article-card__foot">
+              <time class="article-card__date" datetime="2026-07-02">July 2, 2026</time>
+              <a href="#" class="article-card__link" aria-label="Read: From $1,200 Jobs to a $63,000 Contract in 90 Days">Read More →</a>
+            </div>
+          </article>
+
+          <article class="article-card card reveal-up" style="--delay:.2s" aria-labelledby="art3-title">
+            <div class="article-card__tag">Revenue Recovery</div>
+            <h3 class="article-card__title" id="art3-title">Why Contractors Lose Money on Jobs They Already Won</h3>
+            <p class="article-card__excerpt">Customer asks for extra work, you say sure, you do it, and at the end nobody remembers agreeing to pay. A signed change order stops that conversation before it starts. Claude writes one in minutes.</p>
+            <div class="article-card__foot">
+              <time class="article-card__date" datetime="2026-06-28">June 28, 2026</time>
+              <a href="#" class="article-card__link" aria-label="Read: Why Contractors Lose Money on Jobs They Already Won">Read More →</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================
+         CALL TO ACTION
+    ================================================ -->
+    <section class="cta-section section" aria-labelledby="cta-heading">
+      <div class="container">
+        <div class="cta-box card reveal-up">
+          <div class="cta-box__orb" aria-hidden="true"></div>
+          <div class="section-label">Ready to Start?</div>
+          <h2 class="cta-box__heading" id="cta-heading">The Skill Is Already There.<br>Let's Build the System.</h2>
+          <p class="cta-box__sub">30-minute strategy call, no pitch, no pressure. Just a real conversation about where your business is and where it could go. Then you decide.</p>
+          <div class="cta-box__actions">
+            <a href="#contact" class="btn btn--primary btn--lg">Book Your Free Call</a>
+            <a href="tel:8039454013" class="btn btn--ghost btn--lg">Call 803-945-4013</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================================================
+       FOOTER
+  ================================================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+
+        <div class="footer__brand">
+          <a href="/" class="footer__logo" aria-label="Steel &amp; Stiletto Consulting">
+            <div class="footer__logo-mark" aria-hidden="true">S&amp;S</div>
+            <div class="footer__logo-text">
+              <span class="footer__logo-name">Steel &amp; Stiletto</span>
+              <span class="footer__logo-sub">Consulting</span>
+            </div>
+          </a>
+          <p class="footer__tagline">Built for the Trades. Run Like a Business.</p>
+          <div class="footer__contacts">
+            <a href="tel:8039454013" class="footer__contact-link">803-945-4013</a>
+            <a href="mailto:info@steelandstiletto.com" class="footer__contact-link">info@steelandstiletto.com</a>
+            <span class="footer__contact-link footer__contact-loc">Newberry, SC · Remote Nationwide</span>
+          </div>
+        </div>
+
+        <nav class="footer__nav" aria-label="Services navigation">
+          <h3 class="footer__nav-heading">Services</h3>
+          <ul role="list">
+            <li><a href="#services">Claude AI Setup</a></li>
+            <li><a href="#services">Contractor Coaching</a></li>
+            <li><a href="#services">Bid &amp; Pricing Templates</a></li>
+            <li><a href="#services">Revenue Recovery</a></li>
+            <li><a href="#services">Business Docs</a></li>
+            <li><a href="#services">GHL Setup</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer__nav" aria-label="Company navigation">
+          <h3 class="footer__nav-heading">Company</h3>
+          <ul role="list">
+            <li><a href="#story">Our Story</a></li>
+            <li><a href="#process">How It Works</a></li>
+            <li><a href="#portfolio">Case Studies</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer__cta">
+          <h3 class="footer__nav-heading">Start Today</h3>
+          <p>90-minute Quick Start for $297. Claude installed, one real problem solved, before we hang up.</p>
+          <a href="#contact" class="btn btn--primary" style="margin-top:1.5rem">Book Quick Start</a>
+        </div>
+
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copy">&copy; 2026 Steel &amp; Stiletto Consulting. All rights reserved.</p>
+        <nav class="footer__legal" aria-label="Legal navigation">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
