@@ -87,7 +87,7 @@ function initCanvas() {
 
   function drawGrid() {
     const size = 60;
-    ctx.strokeStyle = 'rgba(57,255,20,0.04)';
+    ctx.strokeStyle = 'rgba(0,194,203,0.04)';
     ctx.lineWidth   = 0.5;
     ctx.beginPath();
 
@@ -113,7 +113,7 @@ function initCanvas() {
 
       ctx.beginPath();
       ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-      ctx.fillStyle = `rgba(57,255,20,${p.a})`;
+      ctx.fillStyle = `rgba(0,194,203,${p.a})`;
       ctx.fill();
     });
   }
@@ -131,7 +131,7 @@ function initCanvas() {
           ctx.beginPath();
           ctx.moveTo(particles[i].x, particles[i].y);
           ctx.lineTo(particles[j].x, particles[j].y);
-          ctx.strokeStyle = `rgba(57,255,20,${alpha})`;
+          ctx.strokeStyle = `rgba(0,194,203,${alpha})`;
           ctx.lineWidth = 0.5;
           ctx.stroke();
         }
@@ -584,7 +584,7 @@ function initContactForm() {
       btn.innerHTML = origText;
       if (status) {
         status.textContent = '✓ Message sent! We\'ll be in touch within 24 hours.';
-        status.style.color = 'rgba(57,255,20,0.9)';
+        status.style.color = 'rgba(0,194,203,0.9)';
       }
     }, 1200);
   });
@@ -744,7 +744,7 @@ function injectFavicon() {
 
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
     <rect width="32" height="32" rx="8" fill="#080808"/>
-    <text x="16" y="22" font-size="13" font-weight="800" font-family="system-ui,sans-serif" fill="#39FF14" text-anchor="middle">S&amp;S</text>
+    <text x="16" y="22" font-size="13" font-weight="800" font-family="system-ui,sans-serif" fill="#00C2CB" text-anchor="middle">S&amp;S</text>
   </svg>`;
 
   const url  = 'data:image/svg+xml,' + encodeURIComponent(svg);
